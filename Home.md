@@ -52,6 +52,8 @@ choco install visualstudio2019buildtools --package-parameters "--add Microsoft.V
 
 Once done, go on our [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.msi` installer. Run it, disregarding SmartScreen security warning.
 
+You should now find the "SMCE-Godot" app in your start menu.
+
 ## Upgrading
 
 To upgrade to a new version of SMCE-Godot, you have very little to do:
