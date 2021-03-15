@@ -42,7 +42,7 @@ QUIRK: there is a bug of unknown source on macOS which prevents the file-pickers
 
 ### Windows
 
-We recommend using Chocolatey to install the dependencies. [Click on this sentence to find the installation guide most suitable for you.](https://chocolatey.org/courses/installation/installing?method=installing-chocolatey)
+We recommend using Chocolatey to install the dependencies. [Click on this sentence to find the installation guides; the most suitable one is likely "Basic Chocolatey Install".](https://chocolatey.org/courses/installation/installing?method=installing-chocolatey)
 
 Then, in an administrative PowerShell window, invoke:
 ```
