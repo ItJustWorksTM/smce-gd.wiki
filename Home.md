@@ -38,8 +38,7 @@ xcode-select --install
 
 Finally, go on our [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.dmg` for your chosen compiler. Open it on your machine, disregard the unknown source warning, and drag-n-drop the SMCE-Godot app into the Applications folder.
 
-~~QUIRK: there is a bug of unknown source on macOS which prevents the file-pickers from working if you launch the SMCE-Godot application bundle from Launchpad or Finder. Instead, either run it using `open /Applications/SMCE-Godot` in Terminal, or in Finder, navigate to your Applications folder, left-click on the SMCE-Godot app, select "Show Package Contents", and navigate into `Contents` then `macOS`. From there, launch the executable.~~
-UPDATE: Worked around; expect new build soon
+Now you can launch SMCE from Launchpad, or from the Applications folder in Finder.
 
 ### Windows
 
