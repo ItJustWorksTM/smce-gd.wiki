@@ -16,7 +16,7 @@ Install this `.deb` however you'd like; if you do not know how to, the simplest 
 
 The "SMCE-Godot" application should now be installed and usable from your desktop environment.
 
-### macOS - [[WARNING: SMCE is only tested on BigSur]]
+### macOS - \[\[WARNING: SMCE is only tested on BigSur\]\]
 
 We recommend using Homebrew to get dependencies; if you do not have it, you can install with by, in the Terminal app, invoking
 ```
