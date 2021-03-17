@@ -35,7 +35,7 @@ To install AppleClang, invoke the following command in a Terminal:
 ```
 xcode-select --install
 ```
-Note: If you are running macOS Catalina or lower, you might get a message saying that the software is no longer present on Apple's update servers. In that case, go download the latest stable (non-beta) package on the [Apple Developer Downloads page](https://developer.apple.com/download/more/?name=for%20Xcode).
+Note: If you are running macOS Catalina or earlier, you might get a message saying that the software is no longer present on Apple's update servers. In that case, go download the latest stable (non-beta) package on the [Apple Developer Downloads page](https://developer.apple.com/download/more/?name=for%20Xcode).
 
 
 Finally, go on our [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.dmg` for your chosen compiler. Open it on your machine, disregard the unknown source warning, and drag-n-drop the SMCE-Godot app into the Applications folder.
