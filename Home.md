@@ -18,7 +18,7 @@ The "SMCE-Godot" application should now be installed and usable from your deskto
 
 ### macOS - WARNING: SMCE is only tested on Big-Sur
 
-We recommend using Homebrew to get dependencies; if you do not have it, you can install with by, in the Terminal app, invoking
+We recommend using Homebrew to get dependencies; if you do not have it, you can install it by, in the Terminal app, invoking
 ```
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
