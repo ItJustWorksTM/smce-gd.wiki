@@ -40,7 +40,8 @@ Note: If you are running macOS Catalina or earlier, you might get a message sayi
 
 Finally, go on our [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.dmg` for your chosen compiler. Open it on your machine, disregard the unknown source warning, and drag-n-drop the SMCE-Godot app into the Applications folder.
 
-Now you can launch SMCE-Godot from Launchpad, or from the Applications folder in Finder.
+Now you can launch SMCE-Godot from Launchpad, or from the Applications folder in Finder.  
+See [this Apple support guide](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac) for troubleshooting developer identity barriers.
 
 ### Windows
 
