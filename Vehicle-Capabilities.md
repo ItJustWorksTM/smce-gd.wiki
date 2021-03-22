@@ -6,6 +6,7 @@ SMCE Implements most sensors exposed in the Smartcar shield library, and tries t
 * [Ultrasonic](#ultrasonic-distance-sensor)
 * [Odometer](#odometer)
 * [Gyroscope](#gyroscope)
+* [Networking](#networking)
 * [Unsupported](#unsupported-attachments)
 
 ### Motor
@@ -54,3 +55,31 @@ Notes:
 * `VL53L0X`
 * `SRF08`
 * `ServoMotor`
+
+## Networking
+While conventional networking capabilities are not supported (Think WiFi and Bluetooth) due to complexity, SMCE provides a custom MQTT implementation using the [arduino-mqtt](https://github.com/256dpi/arduino-mqtt) interface with the only caveat being that you cannot actually use the WiFi class, as it's merely a shim.
+Here is an example sketch on how to use it:
+```cpp
+#include <MQTT.h>
+#include <WiFi.h>
+
+MQTTClient mqtt;
+
+void setup() {
+    Serial.begin(9600);
+    mqtt.begin(WiFi);
+    // Will connect to localhost port 1883 be default
+    if (mqtt.connect("arduino", "public", "public")) {
+        mqtt.subscribe("/", 2);
+        mqtt.onMessage(+[](String topic, String message) {
+            // handle the message
+            Serial.println("Topic: " + topic + " Message: " + message);
+        });
+    }
+}
+
+void loop() {
+    if (mqtt.connected())
+        mqtt.loop();
+}
+```
