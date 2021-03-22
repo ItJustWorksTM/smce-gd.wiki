@@ -10,7 +10,8 @@ _Note: To open an administrative PowerShell, Click Start, type "PowerShell", rig
 
 Then, in an administrative PowerShell window, invoke:
 ```
-choco install cmake arduino-cli openssl
+choco install cmake --installargs 'ADD_CMAKE_TO_PATH=System'
+choco install arduino-cli openssl
 choco install visualstudio2019buildtools --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"
 ```
 
