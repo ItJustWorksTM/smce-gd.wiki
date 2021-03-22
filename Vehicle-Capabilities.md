@@ -1,4 +1,4 @@
-This page contains information and notes on each attachment implemented currently.
+This page contains information and notes on each attachment implemented currently on the virtual var.
 ## Attachments
 SMCE Implements most sensors exposed in the Smartcar shield library, and tries to emulate them, though do note that these are likely to not match the real world.  
 * [Motor](#motor)
