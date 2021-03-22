@@ -1,0 +1,48 @@
+## Attachments
+### Motor
+Amount: 2  
+Pins: 12,14,13 - 25,26,27  
+Class: `BrushedMotor`  
+Notes:
+* Use `smartcarlib::pins::v2::leftMotorPins` and `smartcarlib::pins::v2::rightMotorPins` in the ctor to get the right pins.
+* `BrushedMotor::setSpeed` take a percentage from 0 to 100, in the emulator this percentage translates to a target speed.
+
+### Infrared distance sensor
+Amount: 4  
+Pins: 0 - 1 - 2 - 3  
+Classes: `GP2D120`, `GP2Y0A02`, `GP2Y0A21`  
+Notes:
+* All classes share the same implementation, so any may work.
+* Infrareds have relatively small range, press `F3` to toggle a debug view to see where they point to.
+
+### Ultrasonic distance sensor
+Amount: 1  
+Pins: 6,7  
+Class: `SR04`  
+Notes:  
+* While it has a large range, a bit of noise is introduced artificially to better emulate how utlra-sonics work.
+* Unlike the infrared sensors, the ultrasonic sensor has a cone shape.
+* At the time of writing the ultrasonic distance sensor does not take the hit angle into account, so the sensor may hit the ground at times.
+
+### Odometer
+Amount: 2  
+Pins: 35,34 - 36,39  
+Class: `DirectionalOdometer` (and `DirectionlessOdometer`)  
+Notes:  
+* Use `smartcarlib::pins::v2::leftOdometerPins` and `smartcarlib::pins::v2::rightOdometerPins` in the ctor to get the right pins.
+* While originally intended to be interrupt based, that's not the case in our re-implementation; don't expect the passed function in the ctor to be executed.
+* Unlike the real world, these odometers track absolute distance traveled, not wheel spin.
+
+### Gyroscope
+Amount: 1  
+Pins: not applicable  
+Class: `GY50`  
+Notes:  
+* The virtual gyroscope simple reports back the absolute local horizontal rotation, while reliable in the real world it's not; so don't use it to determine direction.
+* Offset is currently ignored and will always be 0.
+
+
+### Unsupported attachments
+* `VL53L0X`
+* `SRF08`
+* `ServoMotor`
