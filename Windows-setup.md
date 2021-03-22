@@ -10,9 +10,9 @@ _Note: To open an administrative PowerShell, Click Start, type "PowerShell", rig
 
 Then, in an administrative PowerShell window, invoke:
 ```
-choco install cmake --installargs 'ADD_CMAKE_TO_PATH=System'
-choco install arduino-cli openssl
-choco install visualstudio2019buildtools --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"
+choco install cmake -y --installargs 'ADD_CMAKE_TO_PATH=System'
+choco install arduino-cli openssl -y
+choco install visualstudio2019buildtools -y --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"
 ```
 
 ## Step 2: Install SMCE-Godot
