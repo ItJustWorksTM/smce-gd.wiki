@@ -1,4 +1,13 @@
+This page contains information and notes on each attachment implemented currently.
 ## Attachments
+SMCE Implements most sensors exposed in the Smartcar shield library, and tries to emulate them, though do note that these are likely to not match the real world.  
+* [Motor](#motor)
+* [Infrared](#infrared-distance-sensor)
+* [Ultrasonic](#ultrasonic-distance-sensor)
+* [Odometer](#odometer)
+* [Gyroscope](#gyroscope)
+* [Unsupported](#unsupported-attachments)
+
 ### Motor
 Amount: 2  
 Pins: 12,14,13 - 25,26,27  
@@ -40,7 +49,6 @@ Class: `GY50`
 Notes:  
 * The virtual gyroscope simple reports back the absolute local horizontal rotation, while reliable in the real world it's not; so don't use it to determine direction.
 * Offset is currently ignored and will always be 0.
-
 
 ### Unsupported attachments
 * `VL53L0X`
