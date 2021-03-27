@@ -67,7 +67,7 @@ MQTTClient mqtt;
 
 void setup() {
     Serial.begin(9600);
-    mqtt.begin(WiFi);
+    mqtt.begin("aerostun.dev", 1883, WiFi);
     // Will connect to localhost port 1883 be default
     if (mqtt.connect("arduino", "public", "public")) {
         mqtt.subscribe("/", 2);
