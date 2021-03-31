@@ -6,6 +6,7 @@ SMCE Implements most sensors exposed in the Smartcar shield library, and tries t
 * [Ultrasonic](#ultrasonic-distance-sensor)
 * [Odometer](#odometer)
 * [Gyroscope](#gyroscope)
+* [Camera](#camera)
 * [Networking](#networking)
 * [Unsupported](#unsupported-attachments)
 
@@ -50,6 +51,16 @@ Class: `GY50`
 Notes:  
 * The virtual gyroscope simple reports back the absolute local horizontal rotation, while reliable virtually, in the real world it's not; so don't use it to determine direction.
 * Offset is currently ignored and will always be 0.
+
+### Camera
+Amount: 1  
+pins: not applicable  
+Class: `OV767X`  
+Notes:  
+* You have to include `OV767X.h` to get access to it.
+* There is a global `Camera` object which you can use; manually creating one is not needed.
+* See [here](https://github.com/ItJustWorksTM/libSMCE/blob/master/include/Ardrivo/OV767X.h) for the API and [here](https://github.com/DIT112-V21/smartcar-mqtt-controller/blob/main/arduino/smartcar_mqtt/smartcar_mqtt.ino) on how to use it in practice.
+* Max resolution is 640x480@30fps, you can see the active resolution and fps in the attachment GUI.
 
 ### Unsupported attachments
 * `VL53L0X`
