@@ -49,7 +49,7 @@ Amount: 1
 Pins: not applicable  
 Class: `GY50`  
 Notes:  
-* The virtual gyroscope simple reports back the absolute local horizontal rotation, while reliable virtually, in the real world it's not; so don't use it to determine direction.
+* The virtual gyroscope simple reports back the absolute local horizontal rotation, while reliable virtually, in the real world it's not; so don't use it to determine absolute direction.
 * Offset is currently ignored and will always be 0.
 
 ### Camera
