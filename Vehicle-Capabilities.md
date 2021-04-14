@@ -23,6 +23,7 @@ Amount: 4
 Pins: 0 - 1 - 2 - 3  
 Classes: `GP2D120`, `GP2Y0A02`, `GP2Y0A21`  
 Notes:
+* Maximum distance of .4 meters, no minimum distance.
 * All classes share the same implementation, so any may work.
 * Infrareds have relatively small range, press `F3` to toggle a debug view to see where they point to.
 
@@ -31,6 +32,7 @@ Amount: 1
 Pins: 6,7  
 Class: `SR04`  
 Notes:  
+* Maximum distance of 4 meters, minimum distance of .2 meters.
 * While it has a large range, a bit of noise is introduced artificially to better emulate how utlra-sonics work.
 * Unlike the infrared sensors, the ultrasonic sensor has a cone shape.
 * At the time of writing the ultrasonic distance sensor does not take the hit angle into account, so the sensor may hit the ground at times.
