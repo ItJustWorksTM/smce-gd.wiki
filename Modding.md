@@ -40,7 +40,7 @@ Thats it, once registered the environment will be accesible for use in the profi
 ## Environment expectations
 
 ### Camera position
-When an evironment is loaded SMCE-gd checks if the root node has a function called `init_cam_pos() -> Transform`, if it does it will call it to querry the initial position of where the camera is supposed to be.
+When an evironment is loaded SMCE-gd checks if the root node has a function called `init_cam_pos() -> Transform`, if it does it will call it to query the initial position of where the camera is supposed to be.
 
 It's suggested to put in a dummy camera into your scene and implement it like this:
 
