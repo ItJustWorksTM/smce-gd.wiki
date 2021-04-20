@@ -34,4 +34,4 @@ Once compiled, hit start, you will see a car has appeared and the attachment lis
 
 _**note:** the first time will take considerably longer as it needs to download some Arduino dependencies._
 
-That's pretty much it, there's not much to it; while you are at it you can test out the `Suspend`, `Follow` and `Reset pos` buttons to see what they do. To stop the sketch press `Stop`, the window won't disappear so you can restart the sketch instantly. Note that once a sketch is compiled you can reuse it in multiple boards, but if you decide to recompile a sketch all active boards running that sketch get stopped.
+That's pretty much it, there's not much to it; while you are at it you can try out the `Suspend`, `Follow` and `Reset pos` buttons to see what they do. To stop the sketch press `Stop`; the window won't disappear so you can restart the sketch immediately. Note that once a sketch is compiled you can reuse it in multiple boards, but if you decide to recompile a sketch all active boards running that sketch get stopped.
