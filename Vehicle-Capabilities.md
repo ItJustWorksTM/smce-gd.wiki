@@ -85,7 +85,7 @@ void setup() {
     // Will connect to localhost port 1883 be default
     if (mqtt.connect("arduino", "public", "public")) {
         mqtt.subscribe("/", 2);
-        mqtt.onMessage(+[](String topic, String message) {
+        mqtt.onMessage(+[](String& topic, String& message) {
             // handle the message
             Serial.println("Topic: " + topic + " Message: " + message);
         });
