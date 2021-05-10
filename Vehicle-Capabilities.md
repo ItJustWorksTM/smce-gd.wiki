@@ -45,6 +45,7 @@ Notes:
 * Use `smartcarlib::pins::v2::leftOdometerPins` and `smartcarlib::pins::v2::rightOdometerPins` in the ctor to get the right pins.
 * While originally intended to be interrupt based, that's not the case in our re-implementation; don't expect the passed function in the ctor to be executed.
 * Unlike the real world, these odometers track absolute distance traveled, not wheel spin.
+* Due to a current implementation detail, the maximum distance tracked is 2^16 cm. So don't depend on the odometers counting up infinitely.
 
 ### Gyroscope
 Amount: 1  
