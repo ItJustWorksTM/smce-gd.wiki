@@ -32,7 +32,7 @@ Amount: 1
 Pins: 6,7  
 Class: `SR04`  
 Notes:  
-* Maximum distance of 4 meters, minimum distance of .2 meters.
+* Maximum distance of 4 meters, minimum distance of 2 cm.
 * While it has a large range, a bit of noise is introduced artificially to better emulate how utlra-sonics work.
 * Unlike the infrared sensors, the ultrasonic sensor has a cone shape.
 * At the time of writing the ultrasonic distance sensor does not take the hit angle into account, so the sensor may hit the ground at times.
