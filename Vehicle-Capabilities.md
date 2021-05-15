@@ -9,6 +9,7 @@ SMCE Implements most sensors exposed in the Smartcar shield library, and tries t
 * [Camera](#camera)
 * [Networking](#networking)
 * [Unsupported](#unsupported-attachments)
+* [SD](#sdcard-v13)
 
 ### Motor
 Amount: 2  
