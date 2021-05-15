@@ -40,7 +40,7 @@ Each vehicle shoulld define a set of slots on which you can attach an attachment
 ```
 
 
-_Maybe in the future we can deduce what pins all the attachments nee, but at the time writing such a thing does not exist._
+_Maybe in the future we can deduce what pins all the attachments need, but at the time writing such a thing does not exist._
 
 to get an idea on how a full config is structured see the actual internally used one:  
 https://github.com/ItJustWorksTM/smce-gd/tree/master/project/share/config
