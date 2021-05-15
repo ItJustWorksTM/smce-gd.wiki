@@ -96,7 +96,7 @@ If you want to chang the view distance of the camera attachment you can do so li
 _hint: props can set any godot property of the attachemtn node, check the source code on what is available_
 
 ### Vehicle
-If you want the vehicle that is used (if you made a vehicle mod for example) you can do so like this:
+If you want to configure what vehicle that is used (if you made a vehicle mod for example) you can do so like this:
 `vehicle_config.json`:
 ```json
 {
