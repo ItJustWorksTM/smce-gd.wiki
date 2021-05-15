@@ -97,3 +97,16 @@ void loop() {
         mqtt.loop();
 }
 ```
+
+## SDCard (>=v1.3)
+
+The [SD](https://www.arduino.cc/en/reference/SD) Arduino library can be used to get filesystem access.  
+By default there are no SD cards available, to configure one add the following to your board_config.json:
+```json
+{
+    "sd_cards": [{ "cspin":  0, "root_dir":  "sdcard" }]
+}
+```
+`root_dir` is the directory SMCE-gd will use to emulate the root directory of the sdcard,  
+in the example above the folder `sdcard` is relative to the sketch file's base folder.  
+You can also specify an absolute path but that will break portability.
