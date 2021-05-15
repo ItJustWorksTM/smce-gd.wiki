@@ -7,8 +7,8 @@ SMCE Implements most sensors exposed in the Smartcar shield library, and tries t
 * [Odometer](#odometer)
 * [Gyroscope](#gyroscope)
 * [Camera](#camera)
-* [Networking](#networking)
 * [Unsupported](#unsupported-attachments)
+* [Networking](#networking)
 * [SD](#sdcard-v13)
 
 ### Motor
