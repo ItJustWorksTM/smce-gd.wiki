@@ -26,6 +26,9 @@ SMCE-gd looks for loadable pck files in {smce user_dir}/mods. For faster develop
 ## General warning
 Mod loading works on the premise of overwriting the virtual filesystem of smce-gd, so be real careful of accidentally overwriting any native files with your mod. The best way of avoiding this is to put all your content inside a uniquely named folder.
 
+## Example project
+https://github.com/RuthgerD/smcegd_mod_example
+
  ## Making a custom environment
  The parameters that gets passed to your mod's `init` function allows you to register new environments like this:  
 
@@ -54,5 +57,10 @@ func init_cam_pos() -> Transform:
 ### Car spawn position
 Currently there is no api for this, the car is spawned at global space `Vector(0,3,0)`. Hopefully this will be configurable in the future.
 
-## Example project
-https://github.com/RuthgerD/smcegd_mod_example
+## Custom vehicle (>=v1.3)
+
+Vehicle modding works in the same way as a custom environement, you can register a vehicle with `global.register_environment(name, scene)`.
+
+See the example project for a template. and see [here](https://github.com/ItJustWorksTM/smce-gd/wiki/Configuration#Vehicle) on how to use the custom vehicle.
+
+TODO: write expectations
