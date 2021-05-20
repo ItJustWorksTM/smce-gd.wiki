@@ -1,5 +1,5 @@
 ## Modding
-Modding support has been added since version >=1.2, the main purpose of modding smce-gd **at the moment** is to add new environments without having to completely fork the project. While other things are possible, it's not recommended, in the future things like custom vehicles may get supported.
+Modding support has been added since version >=1.2, the main purpose of modding smce-gd **at the moment** is to add new environments without having to completely fork the project. While other things are possible, it's not recommended.
 
 ## The basics
 Mods are godot .pck files, to make a mod you have to create a new project with the godot editor and create a gdscript file in `res://mods/your_mod_here.gd`, inherting from `Reference`.
