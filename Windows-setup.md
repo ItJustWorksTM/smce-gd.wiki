@@ -9,7 +9,7 @@ Simply open a PowerShell console and invoke the following script:
 [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iwr https://github.com/ItJustWorksTM/libSMCE/releases/download/vignore/InstallToolchain.ps1 -UseBasicParsing | iex
 ``` 
 
-Once you see "Setup successful", you can skip directly to [step 2](#step-2-install-smce-godot).
+Once you see "Setup successful", you can go to the next step.
 
 ## Step 2: Install SMCE-Godot
 
