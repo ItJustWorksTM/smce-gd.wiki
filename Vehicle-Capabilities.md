@@ -78,11 +78,12 @@ Here is an example sketch on how to use it:
 #include <MQTT.h>
 #include <WiFi.h>
 
+WiFiClient net;
 MQTTClient mqtt;
 
 void setup() {
     Serial.begin(9600);
-    mqtt.begin("aerostun.dev", 1883, WiFi);
+    mqtt.begin("aerostun.dev", 1883, net);
     // Will connect to localhost port 1883 be default
     if (mqtt.connect("arduino", "public", "public")) {
         mqtt.subscribe("/", 2);
