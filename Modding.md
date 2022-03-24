@@ -33,7 +33,7 @@ https://github.com/RuthgerD/smcegd_mod_example
  The parameters that gets passed to your mod's `init` function allows you to register new environments like this:  
 
  ```gdscript
- global.register_environment("example/Example", preload("res://src/environments/example/Example.tscn"))
+ global.register_environment("example/Example", load("res://src/environments/example/Example.tscn"))
  ```
 
 basically `register_environment(name: String, scene: PackedScene)`.
