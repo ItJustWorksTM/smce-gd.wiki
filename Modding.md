@@ -23,6 +23,10 @@ Then create an export profile, but only export the pck `Export PCK/Zip`.
 
 SMCE-gd looks for loadable pck files in {smce user_dir}/mods. For faster development it's suggested to directly export your mod to the mods folder.
 
+you can find the user directory in these places:  
+Windows: `%APPDATA%\Godot\app_userdata\SMCE`  
+macOS: `~/Library/Application Support/Godot/SMCE`  
+Linux: `~/.local/share/godot/SMCE`  
 ## General warning
 Mod loading works on the premise of overwriting the virtual filesystem of smce-gd, so be real careful of accidentally overwriting any native files with your mod. The best way of avoiding this is to put all your content inside a uniquely named folder.
 
