@@ -58,8 +58,21 @@ func init_cam_pos() -> Transform:
 
 ![](https://i.imgur.com/fNopy49.png)
 
-### Car spawn position
-Currently there is no api for this, the car is spawned at global space `Vector(0,3,0)`. Hopefully this will be configurable in the future.
+### Car spawn position (>=v1.3.3)
+In the same way as the camera position, smce-gd will look for the `get_spawn_position(hint: String) -> Transform` method,
+This works the same as the camera position query, with a notable exception of the extra argument passed in; `hint`.
+
+This hint string will allow you to differentiate between certain objects and can affect the spawn location you may want to return.
+example:
+```gdscript
+func get_spawn_position(hint: String) -> Transform:
+	match hint:
+		"debug_vehicle": return $DebugVehicleSpawn.global_transform
+		_: return $VehicleSpawn.global_transform
+```
+
+If not defined Transform(Basis(),Vector(0,3,0)) will be used instead.
+
 
 ## Custom vehicle (>=v1.3)
 
