@@ -76,7 +76,7 @@ If not defined Transform(Basis(),Vector(0,3,0)) will be used instead.
 
 ## Custom vehicle (>=v1.3)
 
-Vehicle modding works in the same way as a custom environement, you can register a vehicle with `global.register_environment(name, scene)`.
+Vehicle modding works in the same way as a custom environement, you can register a vehicle with `global.register_vehicle(name, scene)`.
 
 See the example project for a template. and see [here](https://github.com/ItJustWorksTM/smce-gd/wiki/Configuration#Vehicle) on how to use the custom vehicle.
 
