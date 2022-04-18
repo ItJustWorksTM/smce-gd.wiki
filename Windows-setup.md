@@ -18,3 +18,8 @@ Once done, go on our [releases page](https://github.com/ItJustWorksTM/smce-gd/re
 ## Step 3: Contemplate success
 
 You should now find the "SMCE-Godot" app in your start menu.
+
+## Step 4: Tame virus scanner (Optional):
+
+Add an exception for SMCE and its data folder (`%APPDATA%\Godot\app_userdata\SMCE`) to your virus scanner,  
+especially if you have "realtime" / active file scanning enabled as this may delete compiled arduino sketches.
