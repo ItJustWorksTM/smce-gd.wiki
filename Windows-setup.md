@@ -1,6 +1,6 @@
 ### WARNING: SMCE has not been tested on Windows < 10
 
-### (Since SMCE-gd v1.3.3-rc1)
+### (Since SMCE-gd v1.3.3)
 
 ## Step 1: Grab ClangVcrt+CMake
 
